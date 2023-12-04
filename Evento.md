@@ -27,7 +27,7 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   
   - beaconTypeId * (número entero): identificador del tipo de baliza. Posibles valores en /beaconTypes. 1 = App, 2 = Baliza
 
-  - timestamp * (fecha UTC): fecha y hora en formato UTC del momento en el que el evento se ha generado. Es necesario que sea de un máximo de 30 segundos de antiguedad con respecto a la hora UTC. La fecha debe finalizar con el caracter 'Z' que marca que está en UTC
+  - timestamp * (fecha UTC): fecha y hora en formato UTC del momento en el que el evento se ha generado. Es necesario que sea de un máximo de 15 segundos de antiguedad con respecto a la hora UTC. La fecha debe finalizar con el caracter 'Z' que marca que está en UTC
 
   - lon * (número decimal): longitud de coordenadas de tipo WGS 84 donde se ha generado el evento
   
@@ -46,4 +46,4 @@ Con objeto de mantener la calidad de los mensajes se aplicarán los siguientes r
   1. Eventos de tipo **Dentro de zona de riesgo**, tantos mensajes como el usuario esté dentro de la zona de riesgo, un mensaje cada 15 segundos .
   1. Eventos de tipo **Salida de zona de riesgo**, un único mensaje.
 * La posición proporcionada por el GPS no debe tener un error mayor a 5 metros
-* Se requiere una antigüedad máxima de 30 segundos con respecto a la hora UTC
+* Se aceptaran eventos con una antigüedad máxima de 15 segundos con respecto a la hora UTC, y que no sea un dato a futuro. En caso de no cumplirse, se recibirá un: HTTP Status: **400 Bad Request** Error code: 10
