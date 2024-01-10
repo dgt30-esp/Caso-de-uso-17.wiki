@@ -14,7 +14,7 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
     "timestamp": "{{$timestamp}}",
     "lon": -3.767109,
     "lat": 41.954368,
-    "eventTypeId": "1",
+    "eventTypeId": "2",
     "hdop": "5" 
   }
   ```
