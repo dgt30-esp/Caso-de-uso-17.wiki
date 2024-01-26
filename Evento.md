@@ -2,7 +2,7 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
 
 - Method: POST
 
-- URL: {baseUrl}/v1/**events**
+- URL: {baseUrl}/v1/**event**
 
 - Body:
   
