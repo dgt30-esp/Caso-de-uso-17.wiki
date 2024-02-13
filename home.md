@@ -73,6 +73,8 @@ Estos errores tendrán tres categorías principales:
   | 17 | The event has already been marked as started |
   | 19 | The event had been marked as finished automatically |
   | 20 | The event type must be between 2 and 3 |
+  | 21 | The event is in the future|
+  | 22 | The event is outside the Spanish territory|
 
 
 En el caso de obtener un _error 3 - Missing required property_ la respuesta obtenida tendrá un valor en el _message_ que nos indicará los campos que faltan por enviar:
