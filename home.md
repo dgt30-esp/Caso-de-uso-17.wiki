@@ -21,11 +21,11 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 
 - Los detalles de las tablas maestras y datos que pueden componer el evento:
 
-> [Tablas Maestras](/Tablas-Maestras)
+> [Tablas Maestras](https://github.com/dgt30-esp/Caso-de-uso-17/wiki/Tablas-Maestras)
 
 - Información relativa al evento que se debe enviar:
 
-> [Evento](/Evento)
+> [Evento](https://github.com/dgt30-esp/Caso-de-uso-17/wiki/Evento)
 
 ## Errores
 
