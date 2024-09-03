@@ -60,7 +60,7 @@ En el tópico se publican los eventos en formato JSON. Aquí se puede ver un eje
 
 - lat (número decimal): latitud de coordenadas de tipo WGS 84 donde se ha generado el evento
 
-- eventTypeId (número entero): identificador del tipo de evento. Posibles valores 2 = Dentro de zona de riesgo, 3 = Salida de zona de riesgo
+- eventTypeId (número entero): identificador del tipo de evento. Posibles valores: 2 = Dentro de zona de riesgo, 3 = Salida de zona de riesgo
 
 ~~Se puede encontrar más información y un ejemplo de conexión [aquí](https://github.com/dgt30-esp/General/wiki/MQTT).~~
 
