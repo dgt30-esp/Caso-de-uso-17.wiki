@@ -45,7 +45,7 @@ En el tópico se publican los eventos en formato JSON. Aquí se puede ver un eje
 ```json
 {
     "actionId": "94ee059335e587e501cc4bf90613e0814f00a7b08bc7c648fd865a2af6a22cc2",
-    "timestamp": "2024-09-03T07:26:02Z"
+    "timestamp": "2024-09-03T07:26:02Z",
     "lon": -4.400742,
     "lat": 36.740297,
     "eventTypeId": 2
