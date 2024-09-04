@@ -62,7 +62,7 @@ En el tópico se publican los eventos en formato JSON. Aquí se puede ver un eje
 
 - eventTypeId (número entero): identificador del tipo de evento. Posibles valores: 2 = Dentro de zona de riesgo, 3 = Salida de zona de riesgo
 
-~~Se puede encontrar más información y un ejemplo de conexión [aquí](https://github.com/dgt30-esp/General/wiki/MQTT).~~
+Se puede encontrar más información y un ejemplo de conexión [aquí](https://github.com/dgt30-esp/General/wiki/MQTT).
 
 **Nota:** *La información que se está publicando en el entorno de desarrollo es una simulación con información no real que va cambiando a lo largo del día, de forma que se pueda probar la interface de consumo.*
 
