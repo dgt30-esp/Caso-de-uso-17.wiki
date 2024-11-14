@@ -8,7 +8,7 @@ A continuación se muestra la URL con las que se accede a la funcionalidad:
 | Modo | URL | Descripción |
 |------|-----|-------------|
 | Publicación | <https://pre.cmobility30.es/use-case-17> | Endpoint del entorno de integración de clientes para la publicación |
-| Suscripción | ssl://preproduction.cmobility30.es:8883 | Endpoint del entorno de integración para la suscripción             |
+| Suscripción | ssl://production.cmobility30.es:8883 | Endpoint para la suscripción             |
 
 A continuación se describen las dos funcionalidades.
 
